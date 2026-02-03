@@ -27,3 +27,21 @@ Instalar dependencias:
 
 ```bash
 pip install pandas matplotlib
+```
+# Ejecutar la aplicación:
+```bash
+python3 pomodoro.py
+```
+
+# Ejecutar análisis:
+```bash
+python3 analysis.py
+```
+
+
+## Tests
+Para correr los test
+```bash
+python3 -m unittest testpomodoro.py
+```
+
